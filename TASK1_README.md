@@ -18,8 +18,6 @@ I set up a local Strapi instance (standalone example app inside the repository),
 
 ## Commands I ran (chronological)
 
-> Note: run these from the project root unless otherwise stated.
-
 1. Enable Corepack and activate Yarn (if needed):
 
 ```powershell
